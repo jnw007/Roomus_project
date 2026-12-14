@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roomus</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Borel&display=swap" rel="stylesheet">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+    <svg id="fader"></svg>
+    <main>
+        <div class="img-container">
+            <div class="title-div">
+                <h1 class="title-text">Roomus.</h1>
+                <h2 class="tag-line">Find your place. </br>
+                    Find your people.</h2>
+                <h3 class="tinytext">Swipe, Match, Chat, And move in with people who fit your vibe.
+                    Quick. Easy. Practical.</h3>
+                <div class="button-container">
+                    <button id="button-hero" class="contact-us">Contact Us</button>
+                    <button id="button-hero" class="how-it-works">How it Works</button>
+                </div>
+            </div>
+            <div class="style-box"></div>
+            <img class="main-img-div" src="img/students.webp" alt="students">
+        </div>
+
+    </main>
+    <section class="how-sec">
+        <h3 class="ex-title">What you get:</h3>
+        <div class="accordion-list home_faq-2_accordion">
+            <div class="accordion-item">
+                <button class="accordion-question home_faq-2_question" type="button" aria-expanded="false" aria-controls="faq-profile">
+                    <span class="accordion-title">Personalized Profile</span>
+                    <span class="accordion-icon home_faq-2_icon-wrapper" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><path d="M16 6.7v18.6M6.7 16h18.6" /></svg></span>
+                </button>
+                <div class="accordion-answer home_faq-2_answer" id="faq-profile" aria-hidden="true" inert>
+                    <div class="accordion-answer-inner"><p>Tell your story, set your preferences, and let Roomus do the matching.</p></div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <button class="accordion-question home_faq-2_question" type="button" aria-expanded="false" aria-controls="faq-matching">
+                    <span class="accordion-title">Match with Roommates</span>
+                    <span class="accordion-icon home_faq-2_icon-wrapper" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><path d="M16 6.7v18.6M6.7 16h18.6" /></svg></span>
+                </button>
+                <div class="accordion-answer home_faq-2_answer" id="faq-matching" aria-hidden="true" inert>
+                    <div class="accordion-answer-inner"><p>Swipe right on compatible people. If they like you back, it's a match!</p></div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <button class="accordion-question home_faq-2_question" type="button" aria-expanded="false" aria-controls="faq-rooms">
+                    <span class="accordion-title">Find &amp; List Rooms</span>
+                    <span class="accordion-icon home_faq-2_icon-wrapper" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><path d="M16 6.7v18.6M6.7 16h18.6" /></svg></span>
+                </button>
+                <div class="accordion-answer home_faq-2_answer" id="faq-rooms" aria-hidden="true" inert>
+                    <div class="accordion-answer-inner"><p>Discover rooms or boost your listing for more visibility among students.</p></div>
+                </div>
+            </div>
+        </div>
+
+        <h3 class="ex-title">Here's how it works:</h3>
+        <div class="accordion-list home_faq-2_accordion">
+            <div class="accordion-item">
+                <button class="accordion-question home_faq-2_question" type="button" aria-expanded="false" aria-controls="faq-create-profile">
+                    <span class="accordion-title">Create Your Profile</span>
+                    <span class="accordion-icon home_faq-2_icon-wrapper" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><path d="M16 6.7v18.6M6.7 16h18.6" /></svg></span>
+                </button>
+                <div class="accordion-answer home_faq-2_answer" id="faq-create-profile" aria-hidden="true" inert>
+                    <div class="accordion-answer-inner"><p>Say who you are and what you're looking for in a roommate. The more you share, the better you'll match with people who truly fit your vibe.</p></div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <button class="accordion-question home_faq-2_question" type="button" aria-expanded="false" aria-controls="faq-swipe">
+                    <span class="accordion-title">Swipe on Roommates</span>
+                    <span class="accordion-icon home_faq-2_icon-wrapper" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><path d="M16 6.7v18.6M6.7 16h18.6" /></svg></span>
+                </button>
+                <div class="accordion-answer home_faq-2_answer" id="faq-swipe" aria-hidden="true" inert>
+                    <div class="accordion-answer-inner"><p>Scroll through profiles and swipe on people who match your preferences and housing goals. Think of it like dating — but for finding someone to live with.</p></div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <button class="accordion-question home_faq-2_question" type="button" aria-expanded="false" aria-controls="faq-chat">
+                    <span class="accordion-title">Match &amp; Chat</span>
+                    <span class="accordion-icon home_faq-2_icon-wrapper" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><path d="M16 6.7v18.6M6.7 16h18.6" /></svg></span>
+                </button>
+                <div class="accordion-answer home_faq-2_answer" id="faq-chat" aria-hidden="true" inert>
+                    <div class="accordion-answer-inner"><p>If both of you swipe right, it's a match! Start chatting, share listings, and plan your housing hunt together — all inside the app.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="form">
+        <form>
+            <h3 class="ex-title first">Be the first to try it!</h3>
+            <div class="name-email">
+                <div>
+                    <label for="name">Name*</label> </br>
+                    <input id="name" type="text">
+                </div>
+                <div>
+                    <label for="name-email">Email*</label></br>
+                    <input id="email" type="email">
+                </div>
+            </div>
+            <div class="message">
+                <label for="message">Message</label>
+                <textarea id="message" class="bigText"></textarea>
+                <input class="submit" type="submit" value="Send">
+            </div>
+        </form>
+    </div>
+</body>
+</html>
